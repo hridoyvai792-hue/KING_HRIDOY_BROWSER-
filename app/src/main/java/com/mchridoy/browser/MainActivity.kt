@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
 import coil.load
+import coil.transform.CircleCropTransformation
 import com.mchridoy.browser.databinding.ActivityMainBinding
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -60,6 +61,11 @@ class MainActivity : AppCompatActivity() {
         applyKeepScreenOn(preferences.keepScreenOn)
         applyBackgroundPhoto(preferences.backgroundImageUrl, preferences.backgroundOpacity)
         audioRouting.setSpeakerphone(preferences.speakerOn)
+
+        // Load profile photo as a circle beside the title
+        binding.ivProfileHeader.load(R.drawable.hridoy_photo) {
+            transformations(CircleCropTransformation())
+        }
 
         val localizedCtx = LocaleHelper.localizedContext(this, preferences.language)
 
