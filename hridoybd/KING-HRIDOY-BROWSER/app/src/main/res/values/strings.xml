@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KING HRIDOY BROWSER</string>
+    <string name="btn_call">CALL</string>
+    <string name="btn_end">END</string>
+    <string name="btn_mic_on">MIC ON</string>
+    <string name="btn_mic_off">MIC OFF</string>
+    <string name="btn_auto_sync">AUTO SYNC</string>
+    <string name="btn_auto_sync_off">SYNC OFF</string>
+    <string name="btn_speaker">SPEAKER</string>
+    <string name="btn_speaker_on">SPK ON</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_call_all">CALL ALL</string>
+    <string name="btn_end_all">END ALL</string>
+    <string name="cd_reload">Reload panel</string>
+    <string name="settings_title">Control Settings</string>
+    <string name="label_language">Language</string>
+    <string name="label_call_type">Call Type</string>
+    <string name="call_type_voice">Voice Call</string>
+    <string name="call_type_video">Video Call</string>
+    <string name="label_stagger_delay">Call All Stagger Delay</string>
+    <string name="label_desktop_mode">Desktop Web Mode</string>
+    <string name="label_keep_screen_on">Keep Screen On</string>
+    <string name="label_start_url">Default Start URL</string>
+    <string name="label_bg_photo_url">Background Photo URL (optional)</string>
+    <string name="label_permissions">Device Permissions</string>
+    <string name="perm_mic">Microphone</string>
+    <string name="perm_cam">Camera</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_denied">Not Granted</string>
+    <string name="btn_request_permissions">Request Mic &amp; Camera</string>
+    <string name="btn_clear_sessions">Clear All 5 Sessions</string>
+    <string name="btn_save_settings">Save Settings</string>
+    <string name="toast_sessions_cleared">All 5 sessions cleared</string>
+</resources>

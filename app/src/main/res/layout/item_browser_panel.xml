@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_panel_glass"
+    android:clipToOutline="true"
+    android:elevation="6dp"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <!-- Panel Top Bar: Pale aqua ID badge + Reload button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp">
+
+        <TextView
+            android:id="@+id/tvPanelId"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:background="@drawable/bg_id_badge"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:textColor="@color/aqua_badge_text"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <!-- Synchronized RED / BLUE LED pair (mutually exclusive) -->
+        <View
+            android:id="@+id/viewLedRed"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/led_off" />
+
+        <View
+            android:id="@+id/viewLedBlue"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/led_off" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnReload"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_reload"
+            android:padding="5dp"
+            android:src="@android:drawable/ic_menu_rotate"
+            android:tint="@color/white" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:indeterminate="true"
+        android:progressTint="@color/cyan_bright"
+        android:visibility="gone" />
+
+    <!-- Isolated WebView container -->
+    <WebView
+        android:id="@+id/panelWebView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="5dp"
+        android:layout_weight="1" />
+
+    <!-- Per-panel Action Row: CALL (emerald-to-cyan) + MIC ON (dark transparent, subtle blue accent) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnCall"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_call_panel"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/btn_call"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMic"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_mic_on"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/btn_mic_on"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

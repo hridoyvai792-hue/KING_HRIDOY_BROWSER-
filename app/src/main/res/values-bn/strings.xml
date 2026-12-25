@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KING HRIDOY BROWSER</string>
+    <string name="btn_call">কল</string>
+    <string name="btn_end">শেষ</string>
+    <string name="btn_mic_on">মাইক চালু</string>
+    <string name="btn_mic_off">মাইক বন্ধ</string>
+    <string name="btn_auto_sync">অটো সিঙ্ক</string>
+    <string name="btn_auto_sync_off">সিঙ্ক বন্ধ</string>
+    <string name="btn_speaker">স্পিকার</string>
+    <string name="btn_speaker_on">স্পিকার চালু</string>
+    <string name="btn_settings">সেটিংস</string>
+    <string name="btn_call_all">সবাইকে কল</string>
+    <string name="btn_end_all">সব শেষ</string>
+    <string name="cd_reload">রিলোড</string>
+    <string name="settings_title">কন্ট্রোল সেটিংস</string>
+    <string name="label_language">ভাষা</string>
+    <string name="label_call_type">কলের ধরন</string>
+    <string name="call_type_voice">ভয়েস কল</string>
+    <string name="call_type_video">ভিডিও কল</string>
+    <string name="label_stagger_delay">কল অল বিলম্ব</string>
+    <string name="label_desktop_mode">ডেস্কটপ ওয়েব মোড</string>
+    <string name="label_keep_screen_on">স্ক্রিন চালু রাখুন</string>
+    <string name="label_start_url">ডিফল্ট স্টার্ট URL</string>
+    <string name="label_bg_photo_url">ব্যাকগ্রাউন্ড ছবির URL (ঐচ্ছিক)</string>
+    <string name="label_permissions">ডিভাইস পারমিশন</string>
+    <string name="perm_mic">মাইক্রোফোন</string>
+    <string name="perm_cam">ক্যামেরা</string>
+    <string name="status_granted">অনুমোদিত</string>
+    <string name="status_denied">অনুমতি নেই</string>
+    <string name="btn_request_permissions">মাইক ও ক্যামেরা অনুমতি নিন</string>
+    <string name="btn_clear_sessions">৫টি সেশন মুছুন</string>
+    <string name="btn_save_settings">সংরক্ষণ করুন</string>
+    <string name="toast_sessions_cleared">সব ৫টি সেশন মুছে ফেলা হয়েছে</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="navy_base">#060B17</color>
+    <color name="aqua_badge_text">#CFFAFE</color>
+    <color name="cyan_bright">#22D3EE</color>
+    <color name="emerald_accent">#34D399</color>
+    <color name="coral_accent">#FB7185</color>
+</resources>
