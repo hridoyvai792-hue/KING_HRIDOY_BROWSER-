@@ -45,13 +45,22 @@
             android:gravity="center_vertical"
             android:orientation="horizontal" />
 
-        <!-- Header preserving exact title: KING HRIDOY BROWSER -->
+        <!-- Header preserving exact title: KING HRIDOY BROWSER with Profile Photo -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="44dp"
             android:gravity="center_vertical"
             android:paddingStart="6dp"
             android:paddingEnd="6dp">
+
+            <ImageView
+                android:id="@+id/ivProfileHeader"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="10dp"
+                android:contentDescription="Profile Photo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/hridoy_photo" />
 
             <TextView
                 android:id="@+id/tvAppTitle"
