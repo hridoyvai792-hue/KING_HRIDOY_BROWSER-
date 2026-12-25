@@ -74,7 +74,7 @@ class MainActivity : AppCompatActivity() {
         panels.forEach { it.setup(preferences, localizedCtx) }
         populateFairyLightStrips(count = 16)
 
-        // Single centralized controller keeps all 4 panels & fairy bulb strips synchronized
+        // Single centralized controller keeps all 5 panels & fairy bulb strips synchronized
         ledSyncController = LedSyncController { phase ->
             panels.forEach { it.applyLedPhase(phase) }
             val bulbRes = when (phase) {
@@ -285,10 +285,14 @@ class MainActivity : AppCompatActivity() {
     override fun onResume() {
         super.onResume()
         ledSyncController.start()
+        binding.neonStrobeBorder.startAnimation()
+        binding.starSparkleOverlay.startAnimation()
     }
 
     override fun onPause() {
         ledSyncController.stop()
+        binding.neonStrobeBorder.stopAnimation()
+        binding.starSparkleOverlay.stopAnimation()
         super.onPause()
     }
 
