@@ -190,11 +190,11 @@
                     android:text="@string/btn_end_all" />
             </LinearLayout>
 
-            <!-- Style 4 Star Sparkle overlay on top of bottom buttons (passes clicks through) -->
+            <!-- Style 4 Star Sparkle overlay on top of bottom buttons (FIXED: 56dp instead of match_parent) -->
             <com.mchridoy.browser.StarSparkleOverlayView
                 android:id="@+id/starSparkleOverlay"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="56dp"
                 android:clickable="false"
                 android:focusable="false" />
         </FrameLayout>
