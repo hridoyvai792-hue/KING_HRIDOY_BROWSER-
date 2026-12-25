@@ -56,7 +56,8 @@ class MainActivity : AppCompatActivity() {
 
         appSettings = AppSettings(this)
         audioRouting = AudioRoutingHelper(this)
-        preferences = appSettings.load()
+        // Always start in Desktop Web Mode by default
+        preferences = appSettings.load().copy(desktopWebMode = true)
 
         applyKeepScreenOn(preferences.keepScreenOn)
         applyBackgroundPhoto(preferences.backgroundImageUrl, preferences.backgroundOpacity)
@@ -77,7 +78,10 @@ class MainActivity : AppCompatActivity() {
             BrowserPanelController(4, binding.panel5, ::hasAllMediaPermissions, ::requestMediaPermissions, { preferences.callType }) { _, _ -> }
         )
 
-        panels.forEach { it.setup(preferences, localizedCtx) }
+        panels.forEach {
+            it.setup(preferences, localizedCtx)
+            it.applyDesktopMode(true)
+        }
         populateFairyLightStrips(count = 16)
 
         // Single centralized controller keeps all 5 panels & fairy bulb strips synchronized
